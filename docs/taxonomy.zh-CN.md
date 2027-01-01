@@ -81,6 +81,7 @@
 - [ReasoningBank, 2025](https://arxiv.org/abs/2509.25140)
 - [Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory, 2025](https://arxiv.org/abs/2511.20857)
 - [EvolveMem: Self-Evolving Memory Architecture via AutoResearch for LLM Agents, 2026](https://arxiv.org/abs/2605.13941)
+- [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction, 2026](https://arxiv.org/abs/2611.10439)
 
 **为什么重要：** 记忆是最具 Agent 特色的进化形式。它可以在不重新训练底座模型的情况下支持长期成长。
 
