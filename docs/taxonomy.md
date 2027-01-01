@@ -79,6 +79,7 @@ This document organizes Self-Evolving Agents by the technical object that change
 - [ReasoningBank, 2025](https://arxiv.org/abs/2509.25140)
 - [Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory, 2025](https://arxiv.org/abs/2511.20857)
 - [EvolveMem: Self-Evolving Memory Architecture via AutoResearch for LLM Agents, 2026](https://arxiv.org/abs/2605.13941)
+- [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction, 2026](https://arxiv.org/abs/2611.10439)
 
 **Why it matters:** memory is the most agent-native form of evolution. It enables long-horizon improvement without retraining the base model.
 
